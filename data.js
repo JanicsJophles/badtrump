@@ -2,6 +2,166 @@
 // Compiled and fact-checked from the cited reporting. Corrections welcome (with sources).
 window.ENTRIES = [
   {
+    "date": "2026-07-25",
+    "category": "Military & National Security",
+    "title": "US and Iran pause strikes after two weeks of bombing",
+    "summary": "U.S. Central Command stopped announcing new strikes on Iran starting July 25, 2026, after nearly two weeks of intensifying bombing that followed the June ceasefire's collapse, and Tehran halted its own attacks as both sides let talks continue.",
+    "details": "The pause came after Trump declared the ceasefire reached in June 'over' in mid-July, and U.S. forces carried out near-nightly strikes for close to two weeks — including hits aimed at Iran's ability to threaten shipping in the Strait of Hormuz — before halting without explanation on July 25. By July 26, U.S. Ambassador to the UN Mike Waltz said Trump was giving the talks 'some space,' with negotiations underway 'at every level, from the more technical aspect of it all the way to the highest levels.' At a July 25 event, Trump said the war was 'going extremely well' and that Iran no longer had meaningful navy or air force capability, while adding he did not think Tehran was 'ready' for a deal yet. Oil prices fell sharply as the pause held: Brent crude dropped 6.7% to about $90 a barrel by July 27, the third straight day without new strikes. Waltz said the military remained 'locked and loaded' and that Trump was keeping 'all options on the table' if talks collapsed again, as a previous ceasefire had in July.",
+    "sources": [
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/07/26/g-s1-135593/us-pauses-attacks-iran-second-day-tehran"
+      },
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/national-security/2026/07/26/trump-giving-us-iran-talks-some-space-amid-pause-attacks-aide-says/"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/7/25/iran-war-live-trump-says-us-locked-and-loaded-as-it-seeks-iran-talks"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-24",
+    "category": "Government, Health & Science",
+    "title": "White House moves ahead with Eisenhower building paint plan",
+    "summary": "Despite a pending lawsuit from preservation groups, a White House deputy assistant told a federal court in late July 2026 that officials were beginning preparations to paint the granite Eisenhower Executive Office Building white.",
+    "details": "More than two dozen architects, historians and restoration experts have sued to stop the plan, which the White House says will cost at least $7.5 million, arguing that mineral silicate paint cannot properly bond to granite and would trap moisture, requiring the stone to be sanded and eventually stripped and repainted at further cost. In a court filing, deputy assistant to the president Heather Martin said the White House Office of Administration — not the General Services Administration, which normally maintains federal buildings — was proceeding with the project. That distinction matters because GSA-run projects trigger review under the National Historic Preservation Act and the National Environmental Policy Act, while the White House's own office argues it is not bound by those laws. 'The precedent is potentially devastating,' said Greg Werkheiser of Cultural Heritage Partners, one of the groups suing, warning that any president could pull a project out of an agency subject to review and run it from the West Wing to sidestep oversight. The Eisenhower building, completed in 1888 next to the White House, is a designated National Historic Landmark.",
+    "sources": [
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/style/2026/07/24/trumps-plan-paint-eisenhower-could-damage-stone-law/"
+      },
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2026/04/11/politics/eisenhower-executive-office-building-paint-trump"
+      },
+      {
+        "name": "NBC Washington",
+        "url": "https://www.nbcwashington.com/news/local/trump-wants-to-paint-the-eisenhower-office-building-white-a-key-federal-agency-will-consider-it/4101377/"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-23",
+    "category": "Economy, Tariffs & Foreign Policy",
+    "title": "New forced-labor tariffs hit 60 countries, nearly all US imports",
+    "summary": "USTR imposed new tariffs of 10% to 12.5% on imports from 60 trading partners — covering nearly all U.S. imports — for failing to ban goods made with forced labor, taking effect July 25 as the temporary global 10% tariff expired.",
+    "details": "The action uses Section 301 of the Trade Act of 1974 rather than the emergency-powers law (IEEPA) the Supreme Court ruled, on February 20, 2026 in Learning Resources v. Trump, does not authorize tariffs — making Section 301 the administration's main tool for imposing duties going forward. USTR Jamieson Greer's office said the tariffs followed two rounds of public hearings and more than 2,100 public comments; countries that adopted and enforced their own forced-labor import bans, including the UK, EU and India, face the lower 10% rate, while countries that have not, including China, Japan and Switzerland, face 12.5%. The Yale Budget Lab estimated the tariffs would cost U.S. households $550 to $1,100 a year and raise consumer prices by roughly 0.4% to 1.1%. Legal challenges to the new tariffs were filed within hours of them taking effect, continuing a pattern in which the administration's trade actions have repeatedly ended up in court.",
+    "sources": [
+      {
+        "name": "USTR",
+        "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/july/fact-sheet-ustr-section-301-action-response-failure-60-economies-ban-imports-produced-forced-labor"
+      },
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/sites/petercohan/2026/07/24/trumps-new-forced-labor-tariffs-who-pays-who-wins-and-will-they-survive-court/"
+      },
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/homenews/administration/5987343-trump-tariffs-imports-forced-labor-section-301/"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-23",
+    "category": "Civil Rights & Culture",
+    "title": "DOJ issues sweeping new religious-liberty guidance for agencies",
+    "summary": "Acting Attorney General Todd Blanche issued updated guidance directing every federal agency to consider religious-exemption claims before enforcing rules, employment policies or contracts, expanding DOJ's 2017 religious-liberty guidelines to reflect newer Supreme Court rulings.",
+    "details": "The memo instructs agencies to weigh religious-liberty concerns 'early in the decision-making process rather than waiting until a lawsuit forces the issue,' and states that religious exercise includes not just belief and worship but everyday religious conduct, which must be accommodated 'whenever practicable and permitted by law.' It directs compliance with the Religious Freedom Restoration Act, Title VII of the Civil Rights Act, and the Constitution across federal programs, hiring, contracting and enforcement, and cites the Supreme Court's 2022 Carson v. Makin decision, which barred Maine from excluding religious schools from a tuition program, as a guiding precedent. The guidance follows a broader pattern of the administration reestablishing religious-liberty offices, including a new civil rights division at HHS focused on religious and conscience protections. The memo does not itself change any statute, but directs how agencies apply existing law going forward.",
+    "sources": [
+      {
+        "name": "Department of Justice",
+        "url": "https://www.justice.gov/opa/pr/acting-attorney-general-blanche-issues-updated-guidance-strengthen-federal-religious-liberty"
+      },
+      {
+        "name": "America Magazine",
+        "url": "https://www.americamagazine.org/news/2026/07/23/trump-religious-liberty-protections/"
+      },
+      {
+        "name": "Angelus News",
+        "url": "https://angelusnews.com/news/nation/blanche-religious-liberty-memo/"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-22",
+    "category": "Promises vs. Reality",
+    "title": "NJ noncitizen voting: real numbers a fraction of Trump's claim",
+    "summary": "New Jersey's governor confirmed a DMV software error let about 6,600 noncitizens register and roughly 400 vote between 2023 and 2024; Trump then posted a far larger, unsupported figure of 35,152 registered noncitizens that fact-checkers could not verify.",
+    "details": "Gov. Mikie Sherrill's office said the state's Motor Vehicle Commission system registered applicants to vote even when they answered 'no' to a citizenship question, misregistering roughly 6,600 people from June 2023 to June 2024; officials said about 400 of them cast ballots, though it is not known how many were actually noncitizens versus people who mis-clicked the form. Sherrill said all affected registrations would be removed and the software vendor replaced. Trump posted on Truth Social that '35,152 is the new number just released by Homeland Security of non-citizens registered to vote in New Jersey' and separately claimed 'thousands and thousands' had voted illegally; PolitiFact and other fact-checkers found no state or federal data supporting either figure, and DHS did not explain where the 35,152 number came from. Separately, and in a distinct, much smaller case, federal prosecutors charged four New Jersey resident aliens with illegally voting and lying on citizenship applications. The episode became a talking point for stricter voter-ID proposals even though the confirmed numbers fell far short of the president's claims.",
+    "sources": [
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/sites/saradorn/2026/07/21/hundreds-of-noncitizens-voted-in-new-jersey-after-dmv-mistakenly-registered-them/"
+      },
+      {
+        "name": "PolitiFact",
+        "url": "https://politifact.com/factchecks/2026/jul/24/donald-trump/new-jersey-illegal-immigrants-vote-save/"
+      },
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/opinions/2026/07/22/new-jerseys-illegal-votes-arent-evidence-systemic-fraud/"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-21",
+    "category": "Immigration & Enforcement",
+    "title": "Judge blocks new limits on immigrant work permits",
+    "summary": "U.S. District Judge Nathaniel Gorton in Boston temporarily blocked USCIS from enforcing new rules that would have cut short work permits for TPS holders from El Salvador, Sudan and Ukraine and stripped work authorization from asylum seekers who missed a new fee.",
+    "details": "The rules stemmed from the 2025 tax-and-spending law (H.R. 1), which for the first time imposed fees on asylum applications and shortened how long Temporary Protected Status holders could keep work permits. In Venezuelan Association of Massachusetts v. USCIS, brought by immigrant-rights groups, the National TPS Alliance, the Asylum Seeker Advocacy Project and two SEIU locals, Gorton issued an emergency order on July 21, 2026, hours before new limits were set to take effect for TPS holders on July 22. His order blocks USCIS from rejecting asylum applications or ending work permits over unpaid fees, from applying the shortened permit rules retroactively to existing TPS holders, and from dropping the standard 30-day processing window for initial asylum work permits. The judge said the order was needed because 'the consequences faced by plaintiffs are potentially severe,' protecting tens of thousands of asylum seekers and immigrants from an immediate loss of their ability to work legally. Gorton set an August 5, 2026 hearing to decide whether to extend the block long-term.",
+    "sources": [
+      {
+        "name": "Reuters (via U.S. News)",
+        "url": "https://www.usnews.com/news/world/articles/2026-07-21/us-judge-blocks-trump-administration-from-stripping-immigrants-of-work-permits"
+      },
+      {
+        "name": "JURIST",
+        "url": "https://www.jurist.org/news/2026/07/federal-judge-blocks-uscis-from-revoking-work-permits-for-asylum-seekers-and-tps-holders/"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-20",
+    "category": "Military & National Security",
+    "title": "Trump tightens rules on defense contractors' China sourcing",
+    "summary": "Trump signed an executive order making it much harder for defense contractors to get waivers to buy critical minerals and components from China and other 'covered nations,' requiring proof they searched for alternatives and a plan to move supply chains elsewhere.",
+    "details": "Under the order, signed July 20, 2026, companies seeking an exemption to keep sourcing from prohibited foreign suppliers must document where their materials come from, show they searched for domestic or allied alternatives, and lay out a plan to phase out the prohibited supplier — or risk losing their contracts. White House trade adviser Peter Navarro said the goal was to end a pattern of contractors claiming 'we tried nothing and we're out of options,' calling the new mapping requirements for critical minerals, components and software 'battlefield preparation' rather than paperwork. The order followed years of concern that Beijing could use export controls on rare earths and other critical minerals — many used in missiles, aircraft and other weapons systems — as leverage against the U.S., as it has done before. The rule builds on existing but loosely enforced prohibitions on buying from geopolitical adversaries for defense programs.",
+    "sources": [
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/politics/2026/07/20/trump-executive-order-hopes-patch-vulnerabilities-defense-supply-chain/"
+      },
+      {
+        "name": "Defense News",
+        "url": "https://www.defensenews.com/news/pentagon-congress/2026/07/20/new-executive-order-tightens-defense-supply-chain-waiver-rules/"
+      },
+      {
+        "name": "The White House",
+        "url": "https://www.whitehouse.gov/fact-sheets/2026/07/fact-sheet-president-donald-j-trump-secures-americas-defense-supply-chains-and-ensures-domestic-acquisition-of-critical-materials/"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-14",
+    "category": "Press, Speech & Democracy",
+    "title": "Judge blocks visa policy targeting researchers as 'censors'",
+    "summary": "Chief U.S. District Judge James Boasberg ruled the State Department's policy of denying visas to and pursuing deportation of foreign researchers and journalists who study disinformation and content moderation likely violates the First Amendment.",
+    "details": "The policy, issued under Secretary of State Marco Rubio, targeted foreign nationals the administration deemed complicit in 'censoring Americans' — a category press-freedom and research groups said swept in ordinary academic research, reporting and fact-checking work on misinformation and platform safety. The Coalition for Independent Technology Research sued, and on July 14, 2026, Boasberg found the policy 'likely unlawfully burdens the speech of non-citizen researchers in the United States in violation of the U.S. Constitution's First Amendment,' temporarily blocking its enforcement. The ruling came months after reports that the State Department had instructed consular officers to screen visa applicants for work in misinformation research, fact-checking, content moderation and trust-and-safety roles — the same week DHS finalized a separate rule capping foreign journalists' visas at 240 days. Press advocates said the two policies together would make it harder for foreign correspondents and academics to report on or study the United States.",
+    "sources": [
+      {
+        "name": "Poynter",
+        "url": "https://www.poynter.org/business-work/2026/federal-judge-blocks-trump-visa-policy-targeting-fact-checkers/"
+      },
+      {
+        "name": "The Integrity Project",
+        "url": "https://www.tipaz.org/latest-news/ffederal-ruling-reverses-trump-administration-policy"
+      }
+    ]
+  },
+  {
     "date": "2026-06-30",
     "category": "Crypto & Personal Profit",
     "title": "Disclosure: Trump made at least $1.4 billion from crypto in 2025",
