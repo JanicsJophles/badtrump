@@ -2,6 +2,153 @@
 // Compiled and fact-checked from the cited reporting. Corrections welcome (with sources).
 window.ENTRIES = [
   {
+    "date": "2026-08-02",
+    "category": "Economy, Tariffs & Foreign Policy",
+    "title": "Trump cancels planned 'WWII-level' strike on Iran for a deal",
+    "summary": "Trump said he had ordered what would have been the 'biggest attack since World War II' on Iran, then called it off within a day after Saudi Arabia, the UAE and Iran itself asked him to give a new deal a chance.",
+    "details": "On Saturday, August 1, 2026, Trump posted on Truth Social that the U.S. was 'locked and loaded and ready to go against the Islamic Republic of Iran, at levels of Military Terror, Strength, and Power not seen since World War II.' By that night he reversed course, writing that 'we have just been asked by Iran, and other Middle Eastern Countries, to hold off any attack in that the parameters of a deal has been agreed to,' and that he'd agreed to cancel it 'subject to being able to rapidly make a DEAL.' He said Saudi Arabia, the United Arab Emirates and Qatar had lobbied him directly to stand down. The framework under discussion would reopen the Strait of Hormuz to commercial shipping 'immediately, completely and totally' and address Iran's nuclear program, picking up threads from the collapsed June ceasefire. Trump said new U.S.-Iran talks, with Oman helping mediate the Hormuz question, would begin Monday, August 3 — just days after the two sides had traded strikes on July 28-29. Oil prices, which had risen on reports the attack was being readied, fell back on the news of its cancellation.",
+    "sources": [
+      {
+        "name": "Fox News",
+        "url": "https://www.foxnews.com/live-news/trump-iran-war-israel-hormuz-august-2"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-08-02/trump-says-iran-talks-to-begin-monday-after-calling-off-strikes"
+      },
+      {
+        "name": "The Jerusalem Post",
+        "url": "https://www.jpost.com/middle-east/iran-news/article-904286"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-02",
+    "category": "Government, Health & Science",
+    "title": "Measles hits 35-year high; RFK Jr. urges vaccination on CNN",
+    "summary": "U.S. measles cases reached 2,371 by July 30, 2026 — the worst year since 1991 for the second year running — and HHS Secretary Robert F. Kennedy Jr. told CNN that parents who haven't vaccinated their children against measles should do so.",
+    "details": "The CDC's tally of 2,371 confirmed 2026 measles cases as of July 30 already exceeded all of 2025's total of 2,289 — itself the worst year since before the U.S. was declared to have eliminated the disease in 2000 — and officials said the country was on track to lose its elimination status this fall. Ninety-three percent of this year's cases are in people who were unvaccinated or whose vaccination status is unknown, and the American Academy of Pediatrics called the outbreak 'an avoidable crisis that disproportionately hurts children.' In an August 2, 2026 CNN interview with Dana Bash, Kennedy — who spent his time at HHS replacing the CDC's vaccine advisory panel with skeptics and overhauling the childhood vaccine schedule — denied responsibility for the outbreak but, when pressed, said the measles vaccine is safe and that unvaccinated parents should get their children the shot. In the same interview he claimed the U.S. has 'the highest death rate from COVID' of any country, which fact-checkers noted is false; Johns Hopkins data does not place the U.S. in the top ten.",
+    "sources": [
+      {
+        "name": "CIDRAP",
+        "url": "https://www.cidrap.umn.edu/measles/cdc-ever-expanding-us-measles-outbreak-tops-last-years-total"
+      },
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2026/08/02/politics/rfk-jr-fauci-medical-misinformation"
+      },
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/sites/omerawan/2026/08/02/a-doctor-fact-checks-secretary-robert-f-kennedy-jrs-cnn-interview/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-01",
+    "category": "Immigration & Enforcement",
+    "title": "ICE detentions hit record high as airport dragnet expands",
+    "summary": "ICE detained more than 46,000 people in July 2026 — a new term record, up from June's 43,000 — as the agency expanded a TSA data-sharing arrangement that lets it arrest travelers at airports for civil immigration violations.",
+    "details": "Internal ICE data obtained by CBS News showed the agency took over 46,000 people into custody in July 2026, breaking the previous Trump-era monthly record of 43,000 set in June, with the total detained population nationwide reaching roughly 68,000 — as the White House pressed the agency to hit 2,000 arrests a day. On July 29, 2026, the watchdog group American Oversight released a Memorandum of Agreement it obtained through a FOIA lawsuit showing TSA had been sharing data on noncitizen travelers with ICE, including people with no criminal record who are suspected only of civil violations like visa overstays; ICE officers were deployed to at least 15 major domestic airports, and ABC News reported at least 27 arrests through the program. Among those detained: Fatima Ameaka, a Johns Hopkins University public health researcher and former Fulbright scholar, arrested by ICE at Baltimore-Washington International Airport on July 28 while boarding a domestic flight over a visa that had expired in June 2024 — despite holding a valid work permit through 2029 and a pending asylum case. She was transferred to a detention facility in Louisiana before being released on July 31 pending an August hearing.",
+    "sources": [
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/ice-detentions-trump-high-july-2026-immigration-crackdown-widens/"
+      },
+      {
+        "name": "ABC News",
+        "url": "https://abcnews.com/US/johns-hopkins-researcher-detained-ice-maryland-airport-university/story?id=135274591"
+      },
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/sites/suzannerowankelleher/2026/07/30/tsa-help-ice-arrests-airports/"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-30",
+    "category": "Crypto & Personal Profit",
+    "title": "Trump family made $500M on crypto deal as outside investors lost 90%",
+    "summary": "A Bloomberg investigation detailed how a 2025 deal between World Liberty Financial and a small blockchain firm, ALT5 Sigma, generated roughly $500 million for the Trump family while retail shareholders who bought into the deal lost more than 90%.",
+    "details": "ALT5 Sigma, a blockchain company with fewer than two dozen employees, pivoted in 2025 to raising $750 million from investors — including hedge funds Point72 Asset Management and ExodusPoint Capital Management — to buy WLFI tokens issued by World Liberty Financial, the Trump-family-linked crypto venture; World Liberty took a stake in ALT5 in return and installed Zach Witkoff, son of Trump Middle East envoy Steve Witkoff, as its chairman. Company disclosures show the Trump family was entitled to roughly $500 million from the transaction. ALT5's stock has since fallen more than 90% from where it traded just before the deal was announced, and the company — since renamed AI Financial Corp — has warned investors about its ability to continue as a going concern. The episode adds to a 2025 disclosure already showing Trump earned more than $580 million total from World Liberty Financial, combining token sales and equity. Senators Elizabeth Warren and Richard Blumenthal separately criticized the arrangement in late July 2026, with Blumenthal accusing Trump of exploiting gaps in crypto regulation and Warren citing polling showing voters disapprove of his crypto income.",
+    "sources": [
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-07-30/how-a-trump-crypto-deal-enriched-the-family-while-investors-lost"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/06/09/trump-world-liberty-financial-crypto-alt5-sigma.html"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/trump-crypto-tie-fueled-family-103000646.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-28",
+    "category": "Economy, Tariffs & Foreign Policy",
+    "title": "Iran war resumes: ceasefire collapses, missiles hit Jordan again",
+    "summary": "After the June ceasefire frayed for weeks, Trump paused a 13-day U.S. bombing campaign on July 24 — only for Iran's Revolutionary Guard to fire ballistic missiles at U.S. forces in Jordan four days later.",
+    "details": "The Islamabad Memorandum's 60-day ceasefire, signed in mid-June 2026, had already 'shown strain' by late June and fully unraveled by early July, with the U.S. and Iran trading strikes for nearly two weeks. On July 24, 2026, Trump halted the American bombing campaign, saying 'good talks' were underway with Iran. That pause lasted four days: in the early hours of July 29 (the evening of July 28 in Washington), Iran's Islamic Revolutionary Guard Corps fired ballistic missiles at the Muwaffaq Salti Air Base and a U.S. Central Command facility in Jordan; Jordanian air defenses intercepted all of the missiles, and no casualties were reported. Hours earlier, Trump had hosted Ukraine's Volodymyr Zelenskyy and Israel's Benjamin Netanyahu separately at the White House. Trump told Fox News 'We'll be hitting them hard' in response, while the IRGC said 'the resistance will continue' as long as U.S. 'vicious actions' persisted. The exchange showed how fragile the June truce remained barely six weeks after it was signed.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/7/29/iran-attacks-us-bases-in-middle-east-as-trump-meets-netanyahu"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/07/27/us-iran-war-trump-hormuz.html"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Jordan"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-27",
+    "category": "Press, Speech & Democracy",
+    "title": "Trump asks Supreme Court to revive mail-ballot restrictions",
+    "summary": "With the midterms fewer than 100 days away, the Trump administration asked the Supreme Court to lift a block on his executive order restricting mail-in voting nationwide.",
+    "details": "Trump signed an executive order on March 31, 2026 attempting to shift control of mail voting from the states, directing the U.S. Postal Service to collect citizenship and eligibility lists from states and giving USPS authority over whether ballots could be delivered to voters not on those lists. Twenty-three Democratic-led states, party committees and nonprofits sued immediately, arguing the Constitution leaves election administration to the states, and a federal judge in Massachusetts blocked the order's core provisions for the 2026 elections. On July 29, 2026, a three-judge D.C. Circuit panel — two Obama appointees and one Trump appointee — declined to disturb a separate district court's refusal to block the order outright, but warned the order 'may not prove feasible to implement in any manner whatsoever' and that courts could still halt it if the administration tried to force the changes 'in the few months remaining before November's midterm election.' On July 27, 2026, the Solicitor General had already asked the Supreme Court for an emergency administrative stay of the Massachusetts injunction, arguing the block was premature since no final regulations had been issued; Justice Ketanji Brown Jackson, who handles emergency matters from that circuit, ordered the plaintiff states to respond by Monday, August 3. The Postal Service itself told courts it was running out of time to implement the changes before ballots go out.",
+    "sources": [
+      {
+        "name": "Votebeat",
+        "url": "https://www.votebeat.org/national/2026/08/03/trump-supreme-court-mail-ballot-restrictions-executive-order-usps/"
+      },
+      {
+        "name": "WHYY",
+        "url": "https://whyy.org/articles/court-trump-mail-ballot-declines-blocking-midterm-elections/"
+      },
+      {
+        "name": "SCOTUSblog",
+        "url": "https://www.scotusblog.com/2026/07/trump-administration-asks-supreme-court-to-clear-the-way-for-new-mail-in-voting-restrictions/"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-23",
+    "category": "Press, Speech & Democracy",
+    "title": "DOJ withdraws subpoenas of NYT reporters after judge's rebuke",
+    "summary": "The Justice Department dropped subpoenas demanding grand jury testimony and phone records from three New York Times journalists and their relatives, after a federal judge said he would quash them if DOJ did not.",
+    "details": "The subpoenas sought the sources behind two Times stories, published July 8-9, 2026, reporting that the Secret Service had blocked Trump from flying home from a NATO summit in Turkey on his Qatari-gifted Air Force One replacement over safety concerns. Investigators demanded not just the reporters' own phone and text records but those of their relatives, including a parent and two spouses. On July 23, 2026, U.S. District Judge Arun Subramanian told prosecutors he would quash the subpoenas if the Justice Department did not withdraw them itself, saying 'subpoenas are the last step, not the first step, but the last step' and that regulations meant to protect journalists had been turned 'on its head.' Federal prosecutors acknowledged mistakes and imprecise wording in their own filings. The Justice Department withdrew the subpoenas that day rather than face the ruling. Press freedom advocates and members of Congress had called the subpoenas — which reached into reporters' family members' records — an attempt to intimidate the press and identify its sources.",
+    "sources": [
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/07/23/nx-s1-5905732/nyt-subpoenas-trump-air-force-one-plane-qatar-security"
+      },
+      {
+        "name": "PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/politics/trump-administration-admits-legal-errors-and-withdraws-subpoenas-of-3-nyt-reporters"
+      },
+      {
+        "name": "Courthouse News Service",
+        "url": "https://www.courthousenews.com/ripped-by-judge-doj-drops-subpoenas-of-new-york-times-reporters/"
+      }
+    ]
+  },
+  {
     "date": "2026-06-30",
     "category": "Crypto & Personal Profit",
     "title": "Disclosure: Trump made at least $1.4 billion from crypto in 2025",
@@ -27,19 +174,19 @@ window.ENTRIES = [
     "category": "Immigration & Enforcement",
     "title": "Supreme Court strikes down birthright citizenship order",
     "summary": "In Trump v. Barbara, the Court ruled 6-3 that the executive order restricting birthright citizenship is unlawful, holding that U.S.-born children of undocumented or temporary-status parents are citizens at birth.",
-    "details": "Chief Justice Roberts wrote the majority opinion, joined by Justices Sotomayor, Kagan, Barrett, and Jackson, holding that children born in the U.S. to parents unlawfully or temporarily present are 'subject to the jurisdiction' of the United States under the 14th Amendment — reaffirming the rule traced to the 1898 Wong Kim Ark decision. Justice Kavanaugh provided a sixth vote against the order on narrower grounds, saying it violated a 1940 federal statute rather than the Constitution, making the constitutional holding effectively 5-4. Justices Thomas, Alito, and Gorsuch dissented. The order had never taken effect anywhere, as every lower court to review it had blocked it. Trump attacked his own appointees ahead of the decision, and the ruling ended an 18-month effort to redefine citizenship for an estimated 150,000-plus babies born each year to parents without permanent status.",
+    "details": "Chief Justice Roberts wrote the majority opinion, joined by Justices Sotomayor, Kagan, Barrett, and Jackson, holding that children born in the U.S. to parents unlawfully or temporarily present are 'subject to the jurisdiction' of the United States under the 14th Amendment — reaffirming the rule traced to the 1898 Wong Kim Ark decision. Justice Kavanaugh provided a sixth vote against the order on narrower grounds, saying it violated a 1940 federal statute rather than the Constitution, making the constitutional holding effectively 5-4. Justices Thomas, Alito, and Gorsuch dissented. The order had never taken effect anywhere, as every lower court to review it had blocked it. Trump attacked his own appointees ahead of the decision, and the ruling ended an 18-month effort to redefine citizenship for an estimated 150,000-plus babies born each year to parents without permanent status. Trump called the ruling 'absolutely insane' on social media in July 2026 and said he would ask the Court to reverse it, but the July 28, 2026 deadline to file a petition for reconsideration passed with no filing, leaving the decision final.",
     "sources": [
       {
         "name": "NPR",
         "url": "https://www.npr.org/2026/06/30/nx-s1-5839358/birthright-citizenship-decision-scotus-trump"
       },
       {
-        "name": "The Washington Post",
-        "url": "https://www.washingtonpost.com/politics/2026/06/30/birthright-citizenship-upheld-by-supreme-court-ruling-against-trump-order/"
+        "name": "U.S. News & World Report",
+        "url": "https://www.usnews.com/news/politics/articles/2026-07-28/deadline-passes-for-trump-to-ask-supreme-court-to-reconsider-birthright-citizenship-ruling"
       },
       {
-        "name": "SCOTUSblog",
-        "url": "https://www.scotusblog.com/2026/06/breaking-down-the-birthright-citizenship-decision/"
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/politics/2026/06/30/birthright-citizenship-upheld-by-supreme-court-ruling-against-trump-order/"
       }
     ]
   },
@@ -1002,19 +1149,19 @@ window.ENTRIES = [
     "category": "Economy, Tariffs & Foreign Policy",
     "title": "U.S. strikes Caracas, captures Maduro; Trump says U.S. will 'run' Venezuela",
     "summary": "U.S. forces bombed Venezuela's capital and captured President Nicolás Maduro, who was flown to New York for trial; Trump said the U.S. would run the country and control its oil sales.",
-    "details": "In the early hours of January 3, 2026, the U.S. launched 'Operation Absolute Resolve' — airstrikes on Caracas and surrounding areas plus a Delta Force raid — capturing Nicolás Maduro and his wife Cilia Flores, who were arraigned in New York on narco-terrorism and drug-trafficking charges. Congress never authorized the operation, and critics including the New York Times editorial board called it illegal; Trump said at a news conference the U.S. would 'run the country until such time as we can do a safe, proper and judicious transition.' Vice President Delcy Rodríguez was sworn in as interim president and later signed a law opening oil production to private companies, while the U.S. lifted oil sanctions and said it would control oil sale proceeds indefinitely. By June 2026 Venezuelan oil exports hit a seven-year high, with Energy Secretary Chris Wright citing over $1 billion in sales in the first weeks and $5 billion expected. In June 2026 a joint U.S.-Venezuelan strike killed Tren de Aragua gang leader Niño Guerrero. The intervention capped a pressure campaign that began with the boat-strike campaign in September 2025, and no new presidential election had been held as of mid-2026.",
+    "details": "In the early hours of January 3, 2026, the U.S. launched 'Operation Absolute Resolve' — airstrikes on Caracas and surrounding areas plus a Delta Force raid — capturing Nicolás Maduro and his wife Cilia Flores, who were arraigned in New York on narco-terrorism and drug-trafficking charges. Congress never authorized the operation, and critics including the New York Times editorial board called it illegal; Trump said at a news conference the U.S. would 'run the country until such time as we can do a safe, proper and judicious transition.' Vice President Delcy Rodríguez was sworn in as interim president and later signed a law opening oil production to private companies, while the U.S. lifted oil sanctions and said it would control oil sale proceeds indefinitely. By June 2026 Venezuelan oil exports hit a seven-year high, with Energy Secretary Chris Wright citing over $1 billion in sales in the first weeks and $5 billion expected. In June 2026 a joint U.S.-Venezuelan strike killed Tren de Aragua gang leader Niño Guerrero. The intervention capped a pressure campaign that began with the boat-strike campaign in September 2025, and no new presidential election had been held as of mid-2026. On July 27, 2026, Trump said the U.S. had sold more than $13 billion of Venezuelan oil since the January capture, far outpacing the $5 billion projected a month earlier, with proceeds still controlled by Washington rather than a Venezuelan government.",
     "sources": [
       {
         "name": "PBS NewsHour",
         "url": "https://www.pbs.org/newshour/show/trump-says-u-s-will-run-venezuela-after-capturing-maduro-in-surprise-military-strike"
       },
       {
-        "name": "NPR",
-        "url": "https://www.npr.org/2026/06/07/nx-s1-5846935/venezuela-is-exporting-more-oil-after-the-u-s-captured-maduro"
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/07/27/trump-says-us-has-sold-more-than-13-billion-of-venezuela-oil-.html"
       },
       {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela"
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/06/07/nx-s1-5846935/venezuela-is-exporting-more-oil-after-the-u-s-captured-maduro"
       }
     ]
   },
@@ -2334,7 +2481,7 @@ window.ENTRIES = [
     "category": "Economy, Tariffs & Foreign Policy",
     "title": "Pressure campaign on Fed's Powell; Warsh installed as chair in 2026",
     "summary": "Trump spent 2025 attacking Fed Chair Jerome Powell and floating his firing over a building renovation, then replaced him with Kevin Warsh, confirmed in May 2026 by the closest vote for a Fed chair in history.",
-    "details": "Throughout 2025 Trump demanded steep interest-rate cuts and attacked Powell with nicknames like 'Too Late,' repeatedly suggesting he could fire him — something no president has done to a Fed chair, since the law only allows removal 'for cause.' In July the administration seized on cost overruns in the Fed's headquarters renovation — a project that grew from $1.9 billion to $2.5 billion — with Trump calling it 'sort of a fireable offense.' On July 24 he toured the construction site and claimed on camera the cost was $3.1 billion; Powell shook his head and pointed out Trump was counting a building finished five years earlier, and Trump backed off the firing threats. Economists warned that political control of the central bank historically leads to higher inflation, which is why Fed independence is protected. In January 2026 Trump nominated Kevin Warsh, a critic of the Fed who has called for 'regime change' at the institution, to succeed Powell; the Senate confirmed him 54-45 on May 13, 2026 — the most divided confirmation vote for a Fed chair ever — and he took office when Powell's term as chair expired. Powell remained on the Fed's board as a governor.",
+    "details": "Throughout 2025 Trump demanded steep interest-rate cuts and attacked Powell with nicknames like 'Too Late,' repeatedly suggesting he could fire him — something no president has done to a Fed chair, since the law only allows removal 'for cause.' In July the administration seized on cost overruns in the Fed's headquarters renovation — a project that grew from $1.9 billion to $2.5 billion — with Trump calling it 'sort of a fireable offense.' On July 24 he toured the construction site and claimed on camera the cost was $3.1 billion; Powell shook his head and pointed out Trump was counting a building finished five years earlier, and Trump backed off the firing threats. Economists warned that political control of the central bank historically leads to higher inflation, which is why Fed independence is protected. In January 2026 Trump nominated Kevin Warsh, a critic of the Fed who has called for 'regime change' at the institution, to succeed Powell; the Senate confirmed him 54-45 on May 13, 2026 — the most divided confirmation vote for a Fed chair ever — and he took office when Powell's term as chair expired. Powell remained on the Fed's board as a governor. In Warsh's first closely watched policy meeting, the Fed voted 9-3 on July 29, 2026 to hold its benchmark rate steady at 3.5%-3.75% despite Trump's continued calls for cuts; three regional bank presidents — Cleveland's Beth Hammack, Minneapolis's Neel Kashkari and Dallas's Lorie Logan — dissented, citing inflation still running above the Fed's 2% target, worsened by tariffs and Iran-war-driven energy costs.",
     "sources": [
       {
         "name": "CNN",
@@ -2342,7 +2489,7 @@ window.ENTRIES = [
       },
       {
         "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/05/13/kevin-warsh-wins-senate-confirmation-as-the-next-federal-reserve-chair.html"
+        "url": "https://www.cnbc.com/2026/07/29/fed-rate-decision-july-2026.html"
       },
       {
         "name": "NPR",
