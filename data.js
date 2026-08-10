@@ -2,6 +2,132 @@
 // Compiled and fact-checked from the cited reporting. Corrections welcome (with sources).
 window.ENTRIES = [
   {
+    "date": "2026-08-09",
+    "category": "Military & National Security",
+    "title": "Iran ceasefire collapses; Pentagon warns missile stockpiles depleted",
+    "summary": "The Islamabad Memorandum ceasefire broke down in July after Iran struck tankers in the Strait of Hormuz; by August the Pentagon was pushing contractors to speed weapons production as stocks ran low and Houthi missiles hit a Saudi refinery.",
+    "details": "Trump formally notified Congress on July 10, 2026 that the ceasefire he had signed weeks earlier at Versailles had effectively collapsed, after Iran struck two tankers in the Strait of Hormuz (killing one crew member) and Trump called the deal 'over,' resuming a bombing campaign he described as a 'military skirmish.' By August 5, Deputy Defense Secretary Steve Feinberg sent defense contractors a memo giving them 21 days to submit plans for 'significantly faster' production, writing 'years-long development cycles are not acceptable'; the memo noted the U.S. stockpile of Patriot interceptors had fallen from about 2,330 before the war to roughly 759-827, a drop of more than 65%. On August 9, Yemen's Houthis claimed a drone strike that set fire to Saudi Aramco's Jazan refinery, which processes 400,000 barrels of oil a day, widening the conflict beyond Iran itself; Saudi officials said the fire was extinguished with no injuries. Trump told Axios the same weekend he was 'low-keying' negotiations with Tehran while leaning on economic pressure, saying Iran 'has no money to pay soldiers.'",
+    "sources": [
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/08/09/nx-s1-5926387/yemens-houthis-claim-attack-on-aramco-oil-facility-in-saudi-arabia-and-other-middle-east-news"
+      },
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/08/09/pentagon-deputy-defense-steve-feinberg-weapons-production-delivery-development-cycles-munitions-shortage/"
+      },
+      {
+        "name": "ABC News",
+        "url": "https://abcnews.com/Politics/us-iran-ceasefire-mou-broke-timeline/story?id=134622392"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-09",
+    "category": "Economy, Tariffs & Foreign Policy",
+    "title": "Netanyahu rejects Trump's 15-point Gaza disarmament plan",
+    "summary": "Israel's prime minister publicly rejected the Board of Peace's 15-point roadmap for Gaza, saying troops will not withdraw further until Hamas is 'truly disarmed,' a public break with a plan Trump had touted as finishing the job of his 20-point ceasefire.",
+    "details": "The 15-point roadmap, published in July 2026 by Trump's 'Board of Peace,' sought to resolve what the original 20-point Gaza ceasefire plan left unfinished: it called for Hamas to hand over its weapons to a Palestinian administration in phases, each independently verified before the next stage of Israeli withdrawal. Netanyahu's office had privately conveyed objections to Washington in late July, and on August 9 he said so publicly: 'The IDF will not make any withdrawal until Hamas is truly disarmed and will continue to thwart threats against our forces and citizens.' Hamas said it had agreed to the plan in principle but would not disarm before a full Israeli withdrawal, leaving the two sides' preconditions for each other's actions in direct conflict. The public rejection marked one of Netanyahu's most direct challenges to a Trump-brokered plan since the two allied on the original ceasefire.",
+    "sources": [
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/world/2026/08/09/netanyahu-rejects-trump-backed-plan-hamas-disarm-israel-leave-gaza/"
+      },
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/world/israel/israel-rejects-trumps-15-point-plan-gaza-pm-benjamin-netanyahu-says-rcna591555"
+      },
+      {
+        "name": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/netanyahu-rejects-trumps-15-point-gaza-plan-insists-he-can-stand-up-to-us-president/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-08",
+    "category": "Immigration & Enforcement",
+    "title": "ICE airport arrests hit new highs; body-camera policy draws scrutiny",
+    "summary": "ICE was averaging 20-40 arrests a day at U.S. airports in July 2026, up from fewer than 10 a day in May 2025, using a TSA passenger-data pipeline, while the agency's new body-camera rollout drew criticism over rules letting officials withhold footage after deaths in custody.",
+    "details": "ICE agents began showing up in force at major U.S. airports in late March 2026, using a data-sharing arrangement with the TSA that dates to May 2025 and primarily draws on TSA's Secure Flight passenger-screening program to flag travelers for civil immigration violations. NBC News reported on August 3 that arrests had climbed to an average of 20 to 40 per day, up from fewer than 10 a day in May 2025, as agents increasingly targeted travelers with expired visas; Stateline reported August 10 that the tactic helped push ICE to a new monthly arrest record. Separately, ICE said on August 8 it expects every field officer and agent to be equipped with a body camera by the end of August. The agency's acting director, David Venturella, defended a policy provision allowing leadership to withhold or delay footage after a serious injury or death in custody when release is deemed in 'the best interests of the agency,' after the AP reported on the rule following several fatal shootings by ICE and Border Patrol officers that were not recorded on camera.",
+    "sources": [
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/politics/immigration/ice-officers-are-increasingly-making-arrests-us-airports-rcna590637"
+      },
+      {
+        "name": "PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/nation/ice-says-it-expects-to-equip-every-field-officer-with-body-cameras-by-the-end-of-august"
+      },
+      {
+        "name": "Stateline",
+        "url": "https://stateline.org/2026/08/10/with-new-tactics-ice-reaches-new-high-in-monthly-arrests/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-07",
+    "category": "Economy, Tariffs & Foreign Policy",
+    "title": "Economy shed 23,000 jobs in July as labor force shrinks",
+    "summary": "The Bureau of Labor Statistics reported the U.S. economy lost 23,000 jobs in July 2026, far below the 83,000 economists expected, with the unemployment rate's dip to 4.1% driven by workers leaving the labor force rather than new hiring.",
+    "details": "The BLS's July 2026 jobs report, released August 7, showed nonfarm payrolls fell by 23,000 versus a consensus forecast of about 83,000 in gains, and the agency revised down May and June figures by a combined 103,000 jobs. The unemployment rate ticked down to 4.1% from June, but economists noted the improvement came because the labor force participation rate fell to 61.4% — its lowest level in more than five years — meaning people stopped looking for work rather than found jobs; the number of unemployed Americans, 6.9 million, barely changed. The weak report followed the August 2025 firing of BLS Commissioner Erika McEntarfer, whom Trump dismissed without evidence after a weak jobs report, raising fresh questions from economists about whether official data would keep flagging bad news honestly. Wage growth also decelerated to 3.2% year-over-year, suggesting the softening labor market extended beyond the topline jobs number.",
+    "sources": [
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/business/economy/july-2026-jobs-report-rcna591138"
+      },
+      {
+        "name": "Fox Business",
+        "url": "https://www.foxbusiness.com/economy/us-jobs-report-july-2026"
+      },
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/news.release/archives/empsit_08072026.htm"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-05",
+    "category": "Pardons & Rule of Law",
+    "title": "New Mexico sues DOJ for blocking Epstein Zorro Ranch probe",
+    "summary": "New Mexico's attorney general sued the Justice Department and Attorney General Todd Blanche, accusing them of stonewalling the state's years-long investigation into alleged abuse at Jeffrey Epstein's Zorro Ranch by withholding unredacted files.",
+    "details": "In a 40-page federal complaint filed August 5, 2026, New Mexico Attorney General Raul Torrez accused the DOJ of blocking access to unredacted investigative files needed for the state's criminal probe of Epstein's 10,000-acre Zorro Ranch property, despite what Torrez called federal prosecutors' 2019 promise to share relevant information once their own case concluded. The DOJ has argued privacy law bars it from handing unredacted files to state investigators, even after Congress's Epstein Files Transparency Act forced the release of roughly 3.5 million pages of records to the public earlier in 2026. The lawsuit came as New Mexico's Epstein Survivors Truth Commission released a 119-page interim report on its own investigation, built on 20 subpoenas and a review of the public file dump, describing similar frustration getting cooperation from federal officials. New Mexico reopened its Zorro Ranch investigation in February 2026.",
+    "sources": [
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/news/us-news/jeffrey-epstein-investigation-new-mexico-sues-doj-todd-blanche-blockin-rcna591015"
+      },
+      {
+        "name": "New Mexico Department of Justice",
+        "url": "https://nmdoj.gov/press-release/new-mexico-sues-doj-for-blocking-access-to-unredacted-epstein-investigative-files-in-zorro-ranch-criminal-probe/"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/8/5/new-mexico-sues-us-justice-department-for-impeding-epstein-probe"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-03",
+    "category": "Crypto & Personal Profit",
+    "title": "Senators ask SEC to probe $TRUMP memecoin as possible 'illegal scam'",
+    "summary": "Senators Elizabeth Warren and Richard Blumenthal asked SEC Chair Paul Atkins to investigate whether Trump's memecoin was fraudulent, citing reports that nearly a million investors lost about $3.81 billion while Trump personally earned roughly $636 million.",
+    "details": "In an August 3, 2026 letter to SEC Chair Paul Atkins, Warren and Blumenthal cited reporting that nearly one million investors lost more than $3.81 billion on the $TRUMP memecoin from its January 2025 debut through the end of June 2026, while Trump earned approximately $636 million from the token. The coin peaked at a roughly $9 billion valuation on January 19, 2025 — the day before Trump's inauguration — with 80% of the supply held by Trump-affiliated entities, and has since fallen more than 97%, trading below $400 million in total value. The senators wrote that the coin's trajectory resembled a 'soft rug pull,' in which insiders gradually cash out while a community of retail buyers stays engaged, and said the SEC 'must be willing to enforce the law even when potential wrongdoers include those with powerful political connections.' The SEC, now chaired by a Trump appointee, had not opened a public investigation as of the letter.",
+    "sources": [
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/homenews/senate/6008164-senators-demand-sec-trump-coin-investigation/"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/warren-blumenthal-ask-sec-investigate-180457901.html"
+      },
+      {
+        "name": "U.S. Senate Banking Committee (Democrats)",
+        "url": "https://www.banking.senate.gov/imo/media/doc/warren_blumenthal_letter_to_sec_re_trump_memecoin.pdf"
+      }
+    ]
+  },
+  {
     "date": "2026-06-30",
     "category": "Crypto & Personal Profit",
     "title": "Disclosure: Trump made at least $1.4 billion from crypto in 2025",
@@ -2144,8 +2270,8 @@ window.ENTRIES = [
     "date": "2025-08-11",
     "category": "Immigration & Enforcement",
     "title": "Federal takeover of D.C. police; troops sent to more cities",
-    "summary": "Trump federalized Washington D.C.'s police and deployed National Guard troops there, then tried to extend deployments to Memphis, Portland, and Chicago — where courts blocked him.",
-    "details": "On August 11, 2025, Trump invoked the D.C. Home Rule Act's emergency section for the first time in history to take over the Metropolitan Police Department, and deployed about 800 D.C. Guard members, later joined by troops from Republican-led states — even though violent crime in D.C. was at a 30-year low. Guard deployments followed to Memphis in the fall, while federal judges blocked deployments to Portland and Chicago. On December 23, 2025, the Supreme Court left the Chicago block in place, saying the administration 'failed to identify a source of authority' for using the military to execute laws in Illinois — its first major check on the deployments. In November 2025, a gunman shot two Guard members near the White House, killing one. By January 2026 troops had been withdrawn from Chicago, Portland, and Los Angeles, but the D.C. deployment was extended through the end of 2026.",
+    "summary": "Trump federalized Washington D.C.'s police and deployed National Guard troops there, then tried to extend deployments to Memphis, Portland, and Chicago — where courts blocked him. The 'temporary' D.C. deployment has since been extended through January 2029.",
+    "details": "On August 11, 2025, Trump invoked the D.C. Home Rule Act's emergency section for the first time in history to take over the Metropolitan Police Department, and deployed about 800 D.C. Guard members, later joined by troops from Republican-led states — even though violent crime in D.C. was at a 30-year low. Guard deployments followed to Memphis in the fall, while federal judges blocked deployments to Portland and Chicago. On December 23, 2025, the Supreme Court left the Chicago block in place, saying the administration 'failed to identify a source of authority' for using the military to execute laws in Illinois — its first major check on the deployments. In November 2025, a gunman shot two Guard members near the White House, killing one. By January 2026 troops had been withdrawn from Chicago, Portland, and Los Angeles, but the D.C. deployment kept growing: the Pentagon extended it through January 2029 — covering the rest of Trump's term, at an estimated cost of $1.4 billion — and by August 2026, as the deployment approached its one-year mark, troop levels had risen to about 5,150, made up of 599 D.C. Guard members and roughly 4,400 more from 21 states, Puerto Rico and the U.S. Virgin Islands, after a 'summer surge' added 1,500 troops ahead of the nation's 250th birthday events.",
     "sources": [
       {
         "name": "The Washington Post",
@@ -2156,8 +2282,8 @@ window.ENTRIES = [
         "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-rejects-trump-bid-deploy-national-guard-illinois-rcna238630"
       },
       {
-        "name": "Capital B News",
-        "url": "https://capitalbnews.org/trump-national-guard-city-updates/"
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/07/14/nx-s1-5892498/national-guard-deployment-dc-2029"
       }
     ]
   },
