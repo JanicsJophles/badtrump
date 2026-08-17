@@ -2,6 +2,111 @@
 // Compiled and fact-checked from the cited reporting. Corrections welcome (with sources).
 window.ENTRIES = [
   {
+    "date": "2026-08-16",
+    "category": "Military & National Security",
+    "title": "Trump scales back South Korea military drills, citing Kim Jong Un ties",
+    "summary": "Trump ordered the Pentagon to 'substantially reduce' the annual Ulchi Freedom Shield exercises with South Korea just before they began, citing his relationship with North Korea's Kim Jong Un and Seoul's refusal to help with the Iran war.",
+    "details": "On August 16, 2026, Trump posted that 'based on my very good relationship with Kim Jong Un, of North Korea, I am not happy with the fact that the United States has, long ago, agreed to participate in Joint Military Exercises with South Korea,' calling the drills a signal that is 'totally inappropriate and hostile' toward Pyongyang, and ordered Defense Secretary Pete Hegseth to substantially reduce them. The announcement came hours before Ulchi Freedom Shield, an 11-day exercise scheduled for August 17-27 involving about 18,000 South Korean troops alongside U.S. forces, was set to begin; the drills have run in some form since the 1970s. Trump also tied the decision to frustration that Seoul had not done more to support the U.S. war effort against Iran. South Korea's Ministry of National Defense responded that the exercises would 'proceed as previously notified and scheduled,' a rare public divergence from Washington by a treaty ally. Regional security analysts noted the U.S. secured no reciprocal concession from North Korea in exchange for scaling back the joint training.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/8/17/trump-says-us-to-substantially-reduce-military-drills-with-south-korea"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-08-16/trump-says-he-s-curtailing-military-drills-with-south-korea"
+      },
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2026/08/16/middleeast/trump-south-korea-military-exercises"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-16",
+    "category": "Economy, Tariffs & Foreign Policy",
+    "title": "Colombia's earthquake tests tariffs as Canada races 50% deadline",
+    "summary": "Colombia's newly inaugurated president asked Trump to pause tariffs after a 7.4-magnitude earthquake killed more than 280 people, while Canada raced to strike a deal before an August 19 deadline that would double U.S. tariffs on its goods to 50%.",
+    "details": "A 7.4-magnitude earthquake struck western Colombia on August 10, 2026, killing more than 280 people and destroying or damaging tens of thousands of homes — the country's most powerful quake in decades. Days later, newly inaugurated President Abelardo de la Espriella, sworn in August 7 after campaigning on reviving Colombia's economy, called Trump and asked him to temporarily suspend tariffs on Colombian goods to aid the recovery, describing the call as cordial; the Trump administration had raised tariffs on Colombia weeks earlier as part of its broader tariff program, and had given no public response to the request as of August 16. Separately, the U.S. and Canada raced to strike a deal before an August 19, 2026 deadline, after missing an August 1 deadline that triggered a 35% tariff on Canadian goods not covered by the USMCA trade pact; without an agreement, Trump has threatened to raise tariffs on roughly $20 billion of Canadian exports to 50%. Canadian negotiators were discussing pairing tariff relief with commitments on energy, F-35 fighter jet purchases, and critical-minerals access for the United States.",
+    "sources": [
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/world/2026/08/16/colombia-earthquake-abelardo-de-la-espriella-trump/b6b238ac-9993-11f1-9cc4-2dc9b46e2d5c_story.html"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/8/15/colombia-asks-trump-to-suspend-tariffs-as-country-reels-from-earthquake"
+      },
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/business/2026/08/15/canada-tariffs-trump-deadline/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-14",
+    "category": "Crypto & Personal Profit",
+    "title": "Trump family crypto venture wins conditional bank charter from OCC",
+    "summary": "The Office of the Comptroller of the Currency gave conditional approval for World Liberty Trust Co. — tied to the Trump family's World Liberty Financial — to become a national trust bank that issues and custodies its own USD1 stablecoin.",
+    "details": "On August 14, 2026, the OCC granted conditional approval to World Liberty Trust Co.'s application for a national trust bank charter, after a 221-day review. World Liberty Financial, which says on its website it is roughly 38% owned by an entity affiliated with Donald Trump and his family, would use the charter to provide digital-asset custody as a fiduciary and to take over issuance of its USD1 stablecoin — which has more than $4 billion in circulation — from its current issuer, BitGo Bank & Trust; the charter excludes ordinary deposit-taking. Final approval still requires World Liberty to meet unspecified 'preopening requirements,' and the OCC said it can modify, suspend or rescind the approval at any time before then. Americans for Financial Reform Education Fund opposed the charter, citing World Liberty's business ties to people convicted of money laundering — some later pardoned by Trump — and to foreign investors, and arguing the firm could not meet a trust bank's fiduciary standard; the OCC said its staff acted 'consistently with their statutory duties and ethical obligations.' The approval lets a company partly owned by the sitting president's family operate under a national bank charter for the first time.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/08/14/world-liberty-trump-occ-bank-charter-stablecoin.html"
+      },
+      {
+        "name": "American Banker",
+        "url": "https://www.americanbanker.com/news/trump-linked-crypto-firm-gets-occ-nod-for-trust-bank-charter"
+      },
+      {
+        "name": "Fox Business",
+        "url": "https://www.foxbusiness.com/politics/trump-linked-world-liberty-crypto-venture-gets-preliminary-approval-from-currency-comptroller"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-14",
+    "category": "Immigration & Enforcement",
+    "title": "ICE's 287(g) deputization program tops 2,300 agreements in 39 states",
+    "summary": "ICE reported it had signed 2,315 agreements deputizing local police and sheriffs to help with immigration enforcement across 39 states, as agents carried out workplace sweeps in Vermont that swept up a man with a pending asylum case.",
+    "details": "As of August 14, 2026, ICE had signed 2,315 Section 287(g) agreements with state and local law enforcement agencies across 39 states and two territories, deputizing officers to perform federal immigration duties such as identifying and holding people for deportation — up from roughly 1,000 agreements about a year earlier. In Vermont, a state with no such agreements, ICE agents arrested at least nine people over a single weekend in early August in workplace and commuting-related operations, including five construction workers in Londonderry and two roof repairmen in Cornwall; a Haitian man with a valid work permit and a pending asylum application was arrested at his White River Junction home, where his wife said an agent drew a gun on her when she asked where he was being taken. Windham County Sheriff Mark Anderson said his agency does not participate in civil immigration enforcement, and a Vermont asylum-assistance advocate called the group workplace arrests 'a little bit of an anomaly' for the state. DHS separately publicized the arrests that week of people with violent criminal convictions, part of a recurring 'worst of the worst' messaging campaign defending the broader enforcement push.",
+    "sources": [
+      {
+        "name": "ICE.gov",
+        "url": "https://www.ice.gov/identify-and-arrest/287g"
+      },
+      {
+        "name": "VTDigger",
+        "url": "https://vtdigger.org/2026/08/14/ice-recently-arrested-at-least-9-people-in-vermont-as-the-agency-appears-to-ramp-up-immigration-enforcement-across-the-state/"
+      },
+      {
+        "name": "DHS",
+        "url": "https://www.dhs.gov/news/2026/08/14/worst-worst-ice-arrests-murderers-pedophiles-rapists-and-violent-assailants"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-11",
+    "category": "Press, Speech & Democracy",
+    "title": "Judge expands nationwide block on Trump's mail-voting order",
+    "summary": "A federal judge ruled the Postal Service cannot enforce Trump's executive order restricting mail-in ballots anywhere in the country, the second court to block the order ahead of the 2026 midterms; DOJ asked the Supreme Court to intervene.",
+    "details": "Trump's March 31, 2026 executive order, 'Ensuring Citizen Verification and Integrity in Federal Elections,' directed DHS to compile lists of citizens from federal databases and told the U.S. Postal Service to stop delivering mail-in and absentee ballots to voters who don't appear on those lists. A first injunction, issued June 25, 2026, already blocked the order in the 23 states and D.C. that had sued over it. On August 11, 2026, U.S. District Judge Indira Talwani ruled in a separate suit brought by the League of Women Voters and other nonpartisan voting groups that USPS cannot implement the order anywhere in the country, writing it was 'prudent to review the EO now, where less than 90 days' remained before the midterms and 'millions of citizens who rely on mail voting require clarity'; she found no law gives USPS authority to regulate who receives ballots. The Justice Department said it disagreed with the ruling and was 'reviewing all options,' and by August 16 had filed an emergency request asking the Supreme Court to let the order take effect while the case continues on appeal.",
+    "sources": [
+      {
+        "name": "Votebeat",
+        "url": "https://www.votebeat.org/national/2026/08/12/trump-executive-order-mail-in-voting-postal-service-injunction/"
+      },
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/08/11/nx-s1-5928383/trump-mail-in-voting-executive-order-usps"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2026/08/11/trump-mail-in-voting-executive-order-us-postal-service"
+      }
+    ]
+  },
+  {
     "date": "2026-06-30",
     "category": "Crypto & Personal Profit",
     "title": "Disclosure: Trump made at least $1.4 billion from crypto in 2025",
@@ -1043,20 +1148,20 @@ window.ENTRIES = [
     "date": "2026-01",
     "category": "Government, Health & Science",
     "title": "Childhood vaccine schedule overhauled; hepatitis B birth dose scaled back",
-    "summary": "The reconstituted CDC advisory panel and HHS cut the childhood vaccine schedule and ended the routine hepatitis B birth-dose recommendation; a court later paused the changes.",
-    "details": "In December 2025, the RFK-appointed ACIP voted 8-3 to stop recommending the routine hepatitis B vaccine birth dose for babies born to mothers who test negative for the virus, and the CDC adopted that change. In January 2026, following a presidential memorandum directing HHS to model U.S. vaccine policy on other countries, HHS cut the number of diseases covered by the routine childhood schedule from 17 to 11 with little public consultation. Earlier, in May 2025, Kennedy had unilaterally dropped COVID-19 vaccine recommendations for healthy children and pregnant women without ACIP input. In March 2026, a federal court stayed the January 2026 schedule changes and the new ACIP members' votes, temporarily restoring the prior (June 2024) schedule.",
+    "summary": "The reconstituted CDC advisory panel and HHS cut the childhood vaccine schedule and ended the routine hepatitis B birth-dose recommendation; a court paused those changes, so in August 2026 Trump signed an executive order trying to cut the schedule again.",
+    "details": "In December 2025, the RFK-appointed ACIP voted 8-3 to stop recommending the routine hepatitis B vaccine birth dose for babies born to mothers who test negative for the virus, and the CDC adopted that change. In January 2026, following a presidential memorandum directing HHS to model U.S. vaccine policy on other countries, HHS cut the number of diseases covered by the routine childhood schedule from 17 to 11 with little public consultation. Earlier, in May 2025, Kennedy had unilaterally dropped COVID-19 vaccine recommendations for healthy children and pregnant women without ACIP input. In March 2026, a federal court stayed the January 2026 schedule changes and the new ACIP members' votes, temporarily restoring the prior (June 2024) schedule. After that stay, Trump signed a new executive order on August 10, 2026, 'Gold Standard Childhood Vaccine Recommendations,' again directing an HHS task force to propose cutting the universal schedule from 17 to 11 diseases and to split the combined MMR (measles-mumps-rubella) shot into three separate appointments. Unlike the stayed January changes, the executive order itself cannot alter the official schedule — federal law requires the CDC director to do that after an open ACIP meeting, and individual states, not Washington, set which vaccines schools can require. Sen. Bill Cassidy (R-La.), who chairs the Senate health committee, said 'Vaccines are overwhelmingly safe... Vaccines DO NOT cause autism,' and warned that breaking up combined shots 'will mean children have to get more shots to get the same protection.'",
     "sources": [
       {
         "name": "AJMC",
         "url": "https://www.ajmc.com/view/cdc-reduces-us-childhood-immunization-schedule-from-17-to-11-diseases"
       },
       {
-        "name": "KFF",
-        "url": "https://www.kff.org/other-health/the-new-federal-vaccine-schedule-what-changed/"
-      },
-      {
         "name": "Georgetown CCF",
         "url": "https://ccf.georgetown.edu/2026/03/31/court-order-presses-pause-on-new-acip-committee-and-changes-to-childhood-vaccination-schedule/"
+      },
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/health/kids-health/trump-order-fewer-childhood-vaccines-rcna591774"
       }
     ]
   },
@@ -1232,20 +1337,20 @@ window.ENTRIES = [
     "date": "2025-11-19",
     "category": "Press, Speech & Democracy",
     "title": "Congress forces Epstein files release; DOJ ultimately publishes 3.5 million pages",
-    "summary": "After newly released Epstein emails said Trump 'knew about the girls,' Congress passed the Epstein Files Transparency Act 427-1 and Trump signed it; the DOJ released millions of pages into early 2026.",
-    "details": "On November 12, 2025, House Oversight Democrats released Epstein estate emails in which Epstein wrote that Trump 'knew about the girls as he asked ghislaine to stop' and 'spent hours at my house' with a trafficking victim; the White House called the emails a hoax proving nothing, and Trump has not been accused of wrongdoing. The same day, Representative Adelita Grijalva was sworn in and provided the 218th signature on a discharge petition forcing a House vote over leadership's objections. Trump dropped his opposition, the House passed the Epstein Files Transparency Act 427-1 on November 18, the Senate passed it by unanimous consent, and Trump signed it on November 19. The DOJ's first release on December 19 was heavily redacted and criticized as covering less than 1% of its holdings, but on January 30, 2026 the department published more than 3 million additional pages, over 2,000 videos, and 180,000 images, bringing the total to about 3.5 million pages. Trump's name appears more than 3,000 times in the files, and in February 2026 a federal judge ordered the DOJ to turn over some files without redactions.",
+    "summary": "After newly released Epstein emails said Trump 'knew about the girls,' Congress passed the Epstein Files Transparency Act 427-1 and Trump signed it; the DOJ released millions of pages into 2026, and in August 2026 a judge cleared more victim-related files over Ghislaine Maxwell's objections.",
+    "details": "On November 12, 2025, House Oversight Democrats released Epstein estate emails in which Epstein wrote that Trump 'knew about the girls as he asked ghislaine to stop' and 'spent hours at my house' with a trafficking victim; the White House called the emails a hoax proving nothing, and Trump has not been accused of wrongdoing. The same day, Representative Adelita Grijalva was sworn in and provided the 218th signature on a discharge petition forcing a House vote over leadership's objections. Trump dropped his opposition, the House passed the Epstein Files Transparency Act 427-1 on November 18, the Senate passed it by unanimous consent, and Trump signed it on November 19. The DOJ's first release on December 19 was heavily redacted and criticized as covering less than 1% of its holdings, but on January 30, 2026 the department published more than 3 million additional pages, over 2,000 videos, and 180,000 images, bringing the total to about 3.5 million pages. Trump's name appears more than 3,000 times in the files, and in February 2026 a federal judge ordered the DOJ to turn over some files without redactions. On August 11, 2026, U.S. District Judge Loretta Preska ruled that the Transparency Act takes precedence over earlier secrecy orders, grand jury secrecy rules, and objections from Ghislaine Maxwell — convicted in 2021 of helping Epstein traffic minors — clearing additional sealed investigative files, to be redacted to protect victims' identities, for release; Preska wrote that continued secrecy would leave 'the public... with an incomplete and potentially misleading picture of Maxwell and Epstein's criminal activities.'",
     "sources": [
       {
         "name": "NBC News",
         "url": "https://www.nbcnews.com/politics/donald-trump/jeffrey-epstein-wrote-trump-knew-girls-referenced-mar-lago-newly-relea-rcna243422"
       },
       {
-        "name": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act"
-      },
-      {
         "name": "CBS News",
         "url": "https://www.cbsnews.com/live-updates/epstein-files-released-doj-2026/"
+      },
+      {
+        "name": "The Spokesman-Review",
+        "url": "https://www.spokesman.com/stories/2026/aug/11/epstein-victim-files-cleared-for-release-over-maxw/"
       }
     ]
   },
