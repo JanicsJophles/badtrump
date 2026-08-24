@@ -2,6 +2,124 @@
 // Compiled and fact-checked from the cited reporting. Corrections welcome (with sources).
 window.ENTRIES = [
   {
+    "date": "2026-08-22",
+    "category": "Economy, Tariffs & Foreign Policy",
+    "title": "US-Canada trade talks collapse; 50% tariffs take effect",
+    "summary": "Trade talks between Washington and Ottawa broke down Aug. 21, triggering 50% U.S. tariffs on about $20 billion of Canadian goods at 12:01 a.m. Aug. 22; Prime Minister Mark Carney said 'you're at war when you get attacked' and announced matching retaliatory tariffs.",
+    "details": "Trump had paused threatened 50% tariffs for three days on Aug. 19, citing a near-deal, but negotiations collapsed Friday night, Aug. 21, before the extended midnight deadline. The tariffs then took effect on roughly $20 billion of Canadian goods, including dairy, alcohol, cement and hockey equipment. Carney said U.S. negotiators 'proposed new terms that were uneconomic, unfair and undermined the net benefits for Canada,' blaming last-minute changes to the American proposal, including new restrictions on Canada's ability to negotiate other trade deals. Carney announced Canada would impose matching 'dollar for dollar' retaliatory tariffs — targeting U.S. steel, dairy, appliances, agricultural equipment, paper and electronics — starting Sept. 8. Trump responded by threatening to raise tariffs on Canadian autos, trucks and metals to 50% as well. The breakdown put the roughly $900 billion USMCA trade relationship in doubt as the Canadian dollar slid on the news.",
+    "sources": [
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/08/22/nx-s1-5941584/us-canada-tariffs"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/8/22/us-imposes-50-tariffs-on-20bn-worth-of-canadian-goods-after-talks-fail"
+      },
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/business/economy/trump-canada-tariffs-autos-metals-rcna594108"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-21",
+    "category": "Immigration & Enforcement",
+    "title": "Judge strikes down 75-country immigrant visa ban as unlawful",
+    "summary": "U.S. District Judge Jeannette Vargas ruled the State Department's January policy suspending immigrant-visa processing for applicants from 75 countries — nearly 40% of the world — was 'patently unlawful' and vacated it entirely.",
+    "details": "The State Department's January 2026 policy, framed as a 'public charge' measure, suspended immigrant-visa issuance to nationals of 75 countries deemed at high risk of becoming dependent on public benefits, including Egypt, Afghanistan, Somalia, Haiti, Brazil and Russia. Ruling Aug. 21 in the Southern District of New York, Judge Vargas found Secretary of State Marco Rubio lacked statutory authority: the Immigration and Nationality Act of 1952 bars nationality-based discrimination in immigrant-visa issuance and gives consular officers, not the secretary of state, authority to adjudicate individual applications. Vargas called the blanket ban a 'direct abrogation' of that statutory scheme, and Fox News reported she called it 'Orwellian.' The ruling vacated the policy and set aside visa denials that had been based solely on it, restoring case-by-case evaluation. The suit was brought by the Catholic Legal Immigration Network, African Communities Together, and individual visa applicants and their U.S. sponsors.",
+    "sources": [
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/08/22/nx-s1-5941765/trump-immigration-visa-ban-75-countries"
+      },
+      {
+        "name": "PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/politics/federal-judge-vacates-trump-policy-that-suspended-processing-of-immigration-visas-from-75-countries"
+      },
+      {
+        "name": "Fox News",
+        "url": "https://www.foxnews.com/politics/federal-judge-blasts-rubio-75-country-visa-freeze-orwellian-strikes-down-policy"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-21",
+    "category": "Government, Health & Science",
+    "title": "HHS floats new vaccine category: 'not recommended during infancy'",
+    "summary": "HHS Secretary Robert F. Kennedy Jr.'s department posted a formal Request for Information proposing to restructure the childhood vaccine framework beyond its current three tiers, including a category for shots 'recommended, but not during infancy.'",
+    "details": "The RFI, posted Aug. 21 with a 30-day public comment window, asks 18 questions about whether to add new categories to the current framework of universal recommendations, risk-based recommendations, and shared clinical decision-making. The most notable proposed category — 'recommended, but not during infancy' — would functionally apply mainly to the Hepatitis B birth dose, the one vaccine where infancy is central to the current recommendation. The move follows Trump's Aug. 10, 2026 executive order attempting to cut the universal childhood schedule from 17 to 11 diseases, and comes after CDC recommendations for several vaccines had already been narrowed earlier in 2026. The RFI doesn't change policy by itself, but signals the framework HHS intends to use to further restructure official vaccine guidance; CDC Director Erica Schwartz said she 'absolutely' believes vaccines are safe and effective.",
+    "sources": [
+      {
+        "name": "STAT News",
+        "url": "https://www.statnews.com/2026/08/21/rfi-reveals-possible-kennedy-strategy-vaccine-policy-changes/"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2026/08/24/rfk-childrens-vaccine-categories"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-19",
+    "category": "Economy, Tariffs & Foreign Policy",
+    "title": "Trump declares 'economic D-Day,' unveils sweeping new Iran sanctions",
+    "summary": "With the Iran war approaching its sixth month and no new ceasefire deal, Trump and Treasury Secretary Scott Bessent announced what they called the 'most crushing economic operation ever' against Iran, threatening 'tremendous' penalties on any country still trading with Tehran.",
+    "details": "Trump announced the sanctions push on Truth Social Aug. 19, calling it an 'ECONOMIC D-DAY' and saying it would target Iranian oil smuggling, swap lines, cash transfers, exchange houses, ship registries and front companies. The push builds on earlier 'Operation Economic Fury' sanctions on Iran's oil, shipping and financial sectors. The UAE suspended financial ties with Iran the same day, citing alleged ballistic-missile launches. Treasury Secretary Scott Bessent was set to detail the new sanctions — described as banning nearly all U.S. trade with Iran, blocking Iranian government assets, and prohibiting foreign assistance and arms sales to it — at a news conference the week of Aug. 24. Iran's Foreign Ministry called the campaign 'US economic terrorism,' and its security chief vowed to 'neutralize the economic war' and threatened to halt oil flow through the Strait of Hormuz. Analysts questioned what additional leverage the U.S. actually had, noting Iran has withstood nearly five decades of American sanctions already.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/8/19/trump-announces-most-crushing-economic-operation-ever-against-iran"
+      },
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/08/24/g-s1-139743/treasury-secretary-scott-bessent-to-unveil-new-economic-sanctions-on-iran"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/08/19/us-iran-war-trump-hormuz-economic-warfare.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-18",
+    "category": "Immigration & Enforcement",
+    "title": "ICE ran deportation flights to Iran while U.S. was bombing it",
+    "summary": "Internal emails obtained by The Intercept show ICE coordinated more than 100 deportations of Iranian nationals to Tehran via charter flights between September 2025 and January 2026 — while the U.S. was at war with Iran — with Iranian officials helping pick who was on the manifests.",
+    "details": "On June 19, 2025, ICE's acting executive associate director ordered the deportation of all 'removable' Iranians, reversing decades of policy that had generally let Iranians with final removal orders remain in the U.S. because of fears of persecution back home. Emails released through a Freedom of Information Act lawsuit by the National Iranian American Council show ICE coordinated the flights — often through Qatari intermediaries, sometimes directly — with the same Iranian government the U.S. was simultaneously bombing during the 'Twelve-Day War' and its aftermath. The first flight, Sept. 29, 2025, deported 54 people to Tehran; further flights followed Dec. 7, 2025, and Jan. 25, 2026. Iranian officials specifically requested that certain named individuals be added to the manifests, and in at least one case ICE mistakenly deported someone not authorized for the flight — an official wrote, 'I have no idea how the case/person got through to the plane.' Among those deported were people whose reasons for fleeing Iran, including converting from Islam to Christianity or being openly gay, are criminalized there.",
+    "sources": [
+      {
+        "name": "The Intercept",
+        "url": "https://theintercept.com/2026/08/18/iran-trump-deportation-flights-ice/"
+      },
+      {
+        "name": "The Washington Times",
+        "url": "https://www.washingtontimes.com/news/2026/aug/20/newly-released-emails-show-quiet-channel-ice-iran-shaped-deportation/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-17",
+    "category": "Military & National Security",
+    "title": "Trump threatens to bomb Oman, claims Hormuz as 'US territory'",
+    "summary": "As the Islamabad Memorandum's 60-day ceasefire window expired Aug. 17 without a follow-on deal, Trump threatened to bomb Oman over a shipping arrangement it was negotiating with Iran, then posted a map labeling the Strait of Hormuz 'NEW U.S. Territory.'",
+    "details": "The ceasefire framework Trump signed in June set a 60-day window that lapsed Aug. 17 with no new agreement. As Iran and Oman worked out a plan for joint management of shipping through the Strait of Hormuz, Trump told Fox News in a phone interview, 'If Oman gets in the way, we'll bomb the s--- out of them.' A former Pentagon Middle East adviser called the threat 'not a credible threat in any sense.' The next day, Aug. 18, Trump posted an image on social media showing the strait circled and labeled 'NEW U.S. Territory,' linking the claim to the ongoing U.S. naval blockade: 'Essentially, that's what it is.' International law recognizes the strait as passing through Iranian and Omani territorial waters, not U.S. waters. Trump also said no talks with Iran were underway, after earlier saying his administration had opened a back channel with Iran's Revolutionary Guard Corps.",
+    "sources": [
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/politics/trump-administration/trump-bomb-oman-iran-strait-hormuz-rcna592971"
+      },
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/homenews/administration/6034751-trump-posts-map-labeling-strait-of-hormuz-as-us-territory/"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/8/17/trump-demands-iran-put-up-the-white-flag-of-surrender-as-mou-expires"
+      }
+    ]
+  },
+  {
     "date": "2026-06-30",
     "category": "Crypto & Personal Profit",
     "title": "Disclosure: Trump made at least $1.4 billion from crypto in 2025",
@@ -2481,7 +2599,7 @@ window.ENTRIES = [
     "category": "Promises vs. Reality",
     "title": "Epstein files: promised release, then 'hoax' — millions of pages withheld",
     "summary": "Asked in a June 2, 2024 Fox interview whether he would declassify the Epstein files, Trump said 'Yeah, yeah, I would,' and in February 2025 Attorney General Pam Bondi said the Epstein 'client list' was 'sitting on my desk right now to review.'",
-    "details": "On February 27, 2025, Bondi handed pro-Trump influencers binders labeled 'The Epstein Files: Phase 1' that contained almost entirely already-public material. Then on July 7, 2025, an unsigned DOJ/FBI memo declared there was no 'client list' and no basis for further releases, and Trump called the affair a Democrat-perpetrated 'hoax,' attacking his own base as 'stupid,' 'foolish' and 'PAST supporters.' Congress overrode him: the House passed the Epstein Files Transparency Act 427-1 on November 18, 2025, the Senate approved it unanimously, and Trump — reversing after resisting for months — signed it November 19, 2025. The DOJ missed the law's December 19, 2025 deadline for full release, instead putting out five heavily redacted waves through January 30, 2026, totaling about 3.5 million pages while acknowledging more than 6 million documents exist; NPR reported in February 2026 that officials had removed or withheld files containing accusations related to Trump himself. Trump fired Bondi on April 2, 2026, reportedly over her handling of the files, installing Todd Blanche as acting attorney general. In late June 2026, U.S. District Judge Emmet Sullivan ruled the administration had likely violated the law and ordered the DOJ to unredact co-conspirator names, release underlying FBI interview notes — including material about unverified allegations against Trump — or justify the withholding by July 2, 2026. As of the end of June 2026, roughly half the government's Epstein records remained unreleased.",
+    "details": "On February 27, 2025, Bondi handed pro-Trump influencers binders labeled 'The Epstein Files: Phase 1' that contained almost entirely already-public material. Then on July 7, 2025, an unsigned DOJ/FBI memo declared there was no 'client list' and no basis for further releases, and Trump called the affair a Democrat-perpetrated 'hoax,' attacking his own base as 'stupid,' 'foolish' and 'PAST supporters.' Congress overrode him: the House passed the Epstein Files Transparency Act 427-1 on November 18, 2025, the Senate approved it unanimously, and Trump — reversing after resisting for months — signed it November 19, 2025. The DOJ missed the law's December 19, 2025 deadline for full release, instead putting out five heavily redacted waves through January 30, 2026, totaling about 3.5 million pages while acknowledging more than 6 million documents exist; NPR reported in February 2026 that officials had removed or withheld files containing accusations related to Trump himself. Trump fired Bondi on April 2, 2026, reportedly over her handling of the files, installing Todd Blanche as acting attorney general. In late June 2026, U.S. District Judge Emmet Sullivan ruled the administration had likely violated the law and ordered the DOJ to unredact co-conspirator names, release underlying FBI interview notes — including material about unverified allegations against Trump — or justify the withholding by July 2, 2026. As of the end of June 2026, roughly half the government's Epstein records remained unreleased. Separately, on August 11, 2026, U.S. District Judge Loretta Preska ruled that the Epstein Files Transparency Act superseded the protective order and grand-jury secrecy arguments Ghislaine Maxwell had cited to keep sealed the discovery record from Virginia Giuffre's 2015 defamation suit against Maxwell — years of depositions and evidence originally sealed by the trial judge. As of Aug. 19, 2026, that record was heading toward public release over Maxwell's objection.",
     "sources": [
       {
         "name": "PBS NewsHour",
@@ -2494,6 +2612,10 @@ window.ENTRIES = [
       {
         "name": "CBS News",
         "url": "https://www.cbsnews.com/news/judge-orders-doj-unredact-more-epstein-files-or-explain-why-blanche/"
+      },
+      {
+        "name": "The New Republic",
+        "url": "https://newrepublic.com/post/214459/federal-judge-orders-release-virginia-giuffre-case-files-ghislaine-maxwell"
       }
     ]
   },
