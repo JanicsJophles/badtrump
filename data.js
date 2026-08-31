@@ -2,6 +2,132 @@
 // Compiled and fact-checked from the cited reporting. Corrections welcome (with sources).
 window.ENTRIES = [
   {
+    "date": "2026-08-30",
+    "category": "Press, Speech & Democracy",
+    "title": "Threatens to report NBC's Welker to FCC over midterms remark",
+    "summary": "Trump said he would report NBC's Kristen Welker to the FCC for 'rebuke or punishment' after she said his primary endorsements had 'mixed results,' invoking FCC Chair Brendan Carr by name.",
+    "details": "In a pre-show live shot on NBC's Washington station, Kristen Welker described Trump's record endorsing primary candidates in 2026 as having 'mixed results.' Trump responded on Truth Social calling it a 'purposeful inaccuracy,' countering that his endorsed candidates won 98% of Republican House primaries and 100% of Senate primaries, and wrote 'she will be reported to the FCC' for 'rebuke or punishment,' urging Chairman Brendan Carr to 'take this Threat to our Country very seriously.' The FCC has no legal authority to punish a journalist or broadcaster over on-air commentary or opinion; the agency's own guidance states it 'cannot prevent the broadcast of any particular point of view.' NBC stood by Welker, saying she is 'one of the best in the business.' The threat is the latest in a pattern of Trump invoking the FCC against broadcasters whose coverage he dislikes; press-freedom group Reporters Without Borders had already ranked the U.S. 64th globally for press freedom.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/8/30/trump-threatens-to-report-journalist-kristen-welker-to-broadcast-regulator"
+      },
+      {
+        "name": "Forbes",
+        "url": "https://www.forbes.com/sites/zacharyfolk/2026/08/30/trump-threatens-to-report-meet-the-press-host-kristen-welker-to-fcc/"
+      },
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2026/08/30/politics/trump-kristen-welker-fcc-nbc"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-28",
+    "category": "Economy, Tariffs & Foreign Policy",
+    "title": "Announces deal for majority U.S. control of Venezuela's oil",
+    "summary": "Trump announced a deal giving the U.S. a 55% stake in a joint venture holding more than 65 billion barrels of Venezuelan oil reserves, seven months after the U.S. military captured President Nicolás Maduro.",
+    "details": "Secretary of State Marco Rubio and Defense Secretary Pete Hegseth negotiated the arrangement with Venezuela's interim president, Delcy Rodríguez, who took over after the U.S. military captured Maduro in January 2026. The deal covers development of 17 oil fields with a proven potential of 65 billion-plus barrels — enough to make the resulting venture the world's second-largest corporate holder of proven oil reserves after Saudi Aramco. The U.S. gets a 55% share split between equity ownership and discounted production rights; Rodríguez said the deal calls for more than $100 billion in investment and would generate over $200 billion in tax revenue for Venezuela. Trump called it 'the biggest oil deal in world history' and said it would lower U.S. gas prices, though analysts were skeptical of near-term relief. Sen. Chris Van Hollen said Trump 'put our service members at risk to get Venezuelan oil for his billionaire buddies,' and key details — who funds the investment, who operates the private venture, and the exact structure of the American stake — remained undisclosed.",
+    "sources": [
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/08/28/nx-s1-5948229/trump-says-u-s-has-entered-deal-with-venezuela-to-take-control-of-65-billion-barrels-of-oil-reserves"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/trump-venezuela-oil-u-s-majority-control-65-billion-barrels/"
+      },
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/08/30/venezuela-oil-reserves-trump-us-access-delcy-rodriguez/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-28",
+    "category": "Immigration & Enforcement",
+    "title": "Judge declines to block Trump's second birthright citizenship order",
+    "summary": "A federal judge denied an emergency request to block Trump's new birthright citizenship order, signed August 6 — five weeks after the Supreme Court struck down his first attempt — but let challengers refile.",
+    "details": "On August 6, 2026, Trump signed two new executive orders after the Supreme Court's June 30 ruling striking down his original day-one order 6-3. The first, titled 'Continuing to Protect the Meaning and Value of American Citizenship,' denies citizenship to children born to parents the administration deems 'alien enemies' or members of terrorist groups, to those born through 'birth tourism' arranged as a commercial transaction, and to children of parents from American Samoa; the second directs federal agencies to combat birth tourism. On August 28, U.S. District Judge Deborah Boardman rejected a coalition of immigrant-rights groups' request for a temporary restraining order against the new orders, but directed them to file a revised complaint addressing the new order specifically before she reconsiders. Birthright citizenship remains constitutionally protected under the 14th Amendment per the June ruling, and the new orders have not taken effect while litigation continues.",
+    "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/8/28/us-judge-denies-injunction-against-trumps-new-birthright-citizenship-order"
+      },
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/08/06/g-s1-137686/trump-birthright-citizenship-immigration-curb"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/trump-new-executive-orders-birthright-citizenship/"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-28",
+    "category": "Immigration & Enforcement",
+    "title": "ICE arrests of immigrants with no criminal record hit record high",
+    "summary": "New federal data show ICE arrested more than 800 people a day with no criminal record in July, on average — the first month over half of those arrested had only civil immigration violations, as the agency pushes toward a 2,000-a-day target.",
+    "details": "A Washington Post analysis of newly released government data, published August 28, 2026, found ICE arrested an average of more than 1,580 people a day in July — a new high for Trump's second term. More than 800 of those daily arrests, on average, involved people with no criminal record; July was the first month in which people with only civil immigration violations, rather than pending criminal charges or convictions, made up more than half of everyone arrested. Federal authorities detained more than 49,000 migrants in July, the highest monthly total of the term. The surge comes as the White House continues pushing ICE toward a target of 2,000 arrests per day, a goal the agency has not yet reached.",
+    "sources": [
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/immigration/2026/08/28/how-ice-arrests-immigrants-with-no-criminal-record-are-soaring-under-trump/"
+      },
+      {
+        "name": "KUOW",
+        "url": "https://www.kuow.org/immigration/2026-08-28/new-records-detail-ice-arrests-during-summer-surge-yakima-seattle-top-the-list"
+      },
+      {
+        "name": "Yahoo News",
+        "url": "https://www.yahoo.com/news/us/articles/ice-arrests-people-without-criminal-222448245.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-27",
+    "category": "Press, Speech & Democracy",
+    "title": "Judge blocks new mail-voting rule days before ballots go out",
+    "summary": "A federal judge granted a 14-day emergency order blocking a new Postal Service rule that would have required election officials to get USPS design approval and upload voters' personal data before mailing ballots, with midterm ballots due out within days.",
+    "details": "The rule, 'Ballot Mail for Federal Elections,' published August 26, 2026, would have barred election officials from mailing ballots unless they secured advance envelope-design approval from the Postal Service and uploaded voters' names, addresses and tracking barcodes into a federal online portal. It implemented a March 2026 Trump executive order directing USPS to regulate mail-ballot eligibility. On August 27, U.S. District Judge Indira Talwani — who had already paused the underlying order twice, in June and August — granted a temporary restraining order, writing 'no law enacted by Congress delegates authority to control mail-in voting to USPS.' The order blocks enforcement of the envelope-design standard, portal sign-up and voter-data upload requirements for any election through November 3, 2026, covering this year's midterms. The case was brought by the League of Women Voters and 24 jurisdictions, including swing states Michigan, Pennsylvania and Arizona; the Postal Service has appealed, and Talwani has scheduled a September 3 hearing on a longer-lasting block.",
+    "sources": [
+      {
+        "name": "CNN",
+        "url": "https://www.cnn.com/2026/08/27/politics/judge-pauses-usps-plan-restrict-mail-voting"
+      },
+      {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/08/26/nx-s1-5945260/trump-mail-in-voting-ballots"
+      },
+      {
+        "name": "KUER",
+        "url": "https://www.kuer.org/politics-government/2026-08-28/judge-again-blocks-trump-mail-ballot-executive-order"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-25",
+    "category": "Government, Health & Science",
+    "title": "First U.S. measles deaths of 2026 reported in Pennsylvania",
+    "summary": "Two unvaccinated Pennsylvania residents died of measles in Lancaster County — the state's first measles deaths in 35 years and the first in the U.S. this year — as the national case count hit its highest level since 1991.",
+    "details": "Pennsylvania health officials confirmed on August 25, 2026 that two unvaccinated residents of Lancaster County had died of measles; the state withheld their ages and other details. Pennsylvania has logged nearly 400 cases in 2026, including 86 in the week before the deaths were announced, with 70 people hospitalized. Nationally, measles cases have already surpassed 2025's full-year total, making 2026 the worst year for the disease since 1991. Lancaster County's kindergarten MMR vaccination rate has fallen to about 88%, below the 95% threshold needed for herd immunity, mirroring a national decline as vaccine exemptions hit an all-time high. The outbreak comes as HHS Secretary Robert F. Kennedy Jr. pushes to loosen vaccine guidance, including an August 10 executive order calling for spacing out childhood vaccines and splitting the combined MMR shot into three separate doses. Pennsylvania Gov. Josh Shapiro told Kennedy that 'his actions and the rhetoric that's coming from this administration are having a negative impact on communities,' while state Health Secretary Dr. Debra Bogen said, 'because measles was largely eliminated in the Commonwealth for more than three decades, people are not familiar with this disease.'",
+    "sources": [
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/health/health-news/measles-pennsylvania-deaths-two-outbreak-rfk-jr-rcna594296"
+      },
+      {
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com/health/2026/08/25/2-measles-related-deaths-reported-pennsylvania-states-first-35-years/"
+      },
+      {
+        "name": "STAT",
+        "url": "https://www.statnews.com/2026/08/25/two-measles-deaths-reported-pennsylvania-residents-not-vaccinated/"
+      }
+    ]
+  },
+  {
     "date": "2026-06-30",
     "category": "Crypto & Personal Profit",
     "title": "Disclosure: Trump made at least $1.4 billion from crypto in 2025",
@@ -4121,7 +4247,7 @@ window.ENTRIES = [
     "category": "Civil Rights & Culture",
     "title": "Transgender troops banned from military service, then discharged",
     "summary": "Executive Order 14183 barred transgender people from serving in the military; after the Supreme Court allowed it in May 2025, the Pentagon began discharging thousands of service members.",
-    "details": "The order, 'Prioritizing Military Excellence and Readiness,' declared that identifying as transgender is inconsistent with military service. Federal judges blocked it in March 2025 — one called it 'soaked in animus' — but on May 6, 2025 the Supreme Court stayed the injunction in United States v. Shilling, letting the ban take effect while appeals continued. Pentagon data showed about 4,240 troops diagnosed with gender dysphoria; roughly 1,000 self-identified for voluntary separation by May 2025, and involuntary discharges based on medical-record reviews began after deadlines in June and July 2025. On June 1, 2026, the D.C. Circuit Court of Appeals ruled in Talbott v. United States that the ban was unlawful and upheld an injunction blocking the discharge of the service members who sued, though the ban remained in force for other transgender troops while litigation continued.",
+    "details": "The order, 'Prioritizing Military Excellence and Readiness,' declared that identifying as transgender is inconsistent with military service. Federal judges blocked it in March 2025 — one called it 'soaked in animus' — but on May 6, 2025 the Supreme Court stayed the injunction in United States v. Shilling, letting the ban take effect while appeals continued. Pentagon data showed about 4,240 troops diagnosed with gender dysphoria; roughly 1,000 self-identified for voluntary separation by May 2025, and involuntary discharges based on medical-record reviews began after deadlines in June and July 2025. On June 1, 2026, the D.C. Circuit Court of Appeals ruled in Talbott v. United States that the ban was unlawful and upheld an injunction blocking the discharge of the service members who sued, though the ban remained in force for other transgender troops while litigation continued. On August 28, 2026, the Justice Department asked the Supreme Court to lift that injunction and let the Pentagon discharge the 28 service members covered by it, led by Army Reserve 2nd Lt. Nicolas Talbott, calling the military's authority over who may serve a matter of 'exceptional importance'; the plaintiffs' attorneys urged the justices to deny the request and let the case proceed to a trial scheduled for January 2027.",
     "sources": [
       {
         "name": "Military.com",
@@ -4134,6 +4260,10 @@ window.ENTRIES = [
       {
         "name": "GLAD Law",
         "url": "https://www.gladlaw.org/a-federal-appellate-court-just-blocked-trumps-military-ban-stopping-the-discharge-of-transgender-service-members/"
+      },
+      {
+        "name": "CNN",
+        "url": "https://edition.cnn.com/2026/08/28/politics/trump-asks-supreme-court-to-uphold-military-ban-on-transgender-service-members"
       }
     ]
   },
